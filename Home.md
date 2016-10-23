@@ -21,7 +21,7 @@ Basic game mechanics implemented so far:
 
 **Game mechanics**
 
-The player runs through 2D platform world and eats ice cream. The more ice cream he eats, the bigger and stronger (but slower) he gets. With time, he looses weight. Depending on how big he is, he can do or not do certain things in the world. This aids him in beating the level.
+The player runs through 2D platform world and eats ice cream. The more ice cream he eats, the bigger and stronger (but less mobile) he gets. Depending on how big he is, he can do or not do certain things in the world. This aids him in beating the level.
 
 The player needs to reach certain size to beat the level. To make things more interesting, there should be multiple ways of playing (strategy) of beating the same level (e.g. to be able to pass going Fat or Thin).
 
@@ -33,4 +33,6 @@ Depending on your style (going fat or thin), you should be able to pass the leve
 
 **Future development ideas**
 
-There should be a timedown or target apple/icecream to collect to make the game more dynamic and increasingly more challenging (i.e. the Ice Cream could melt with time). The player fat attribute could be carried to next level.
+There should be a timedown or target apple/icecream to collect to make the game more dynamic and increasingly more challenging (i.e. the Ice Cream could melt with time).
+The player fat attribute could be carried to next level.
+With running, the player could loose weight. 
