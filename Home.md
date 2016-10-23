@@ -9,7 +9,7 @@ Basic game mechanics implemented so far:
 - Character can push boxes when Fat attribute is "Chubby" (the more Chubby he is, he can do it more easily).
 - Ice cream and Apple Pickups are spawned across the level. Collecting Ice Cream makes the character bigger, collecting -Apple makes him thinner.
 
-Basic game features:
+**Basic game features:**
 
 - camera follows the Character
 - level name is displayed on start
@@ -30,6 +30,6 @@ You can collect ice cream or vegetables. You can get thin or fat depending on wh
 
 Depending on your style (going fat or thin), you should be able to pass the level both ways. This increases game replay ability. Ice cream and apples are sometimes spawned randomly so the player chooses what he needs to advance the level.
 
-Future development ideas
+**Future development ideas**
 
 There should be a timedown or target apple/icecream to collect to make the game more dynamic and increasingly more challenging (i.e. the Ice Cream could melt with time). The player fat attribute could be carried to next level.
