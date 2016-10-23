@@ -9,7 +9,7 @@ Basic game mechanics implemented so far:
 - Character can push boxes when Fat attribute is "Chubby" (the more Chubby he is, he can do it more easily).
 - Ice cream and Apple Pickups are spawned across the level. Collecting Ice Cream makes the character bigger, collecting -Apple makes him thinner.
 
-**Basic game features:**
+**Basic game features implemented so far:**
 
 - camera follows the Character
 - level name is displayed on start
