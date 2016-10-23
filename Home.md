@@ -1,23 +1,26 @@
 **Overview**
+
 This is a prototype of the game I use for learning Unity and discovering general concepts of game development.
 
 Basic game mechanics implemented so far:
 
-one playable level for testing
-Character changes attributes (size, jump power, push power) by collecting Pickups
-Character can push boxes when Fat attribute is "Chubby" (the more Chubby he is, he can do it more easily).
-Ice cream and Apple Pickups are spawned across the level. Collecting Ice Cream makes the character bigger, collecting Apple makes him thinner.
+- one playable level for testing
+- Character changes attributes (size, jump power, push power) by collecting Pickups
+- Character can push boxes when Fat attribute is "Chubby" (the more Chubby he is, he can do it more easily).
+- Ice cream and Apple Pickups are spawned across the level. Collecting Ice Cream makes the character bigger, collecting -Apple makes him thinner.
+
 Basic game features:
 
-camera follows the Character
-level name is displayed on start
-level restarts on dying
-next level is triggered when player reaches far right side of the level
-canvas displays score and fat counters
-moving Spawners spawn Pickups: Ice Cream and Apple
-Pickups are animated to move up and down
+- camera follows the Character
+- level name is displayed on start
+- level restarts on dying
+- next level is triggered when player reaches far right side of the level
+- canvas displays score and fat counters
+- moving Spawners spawn Pickups: Ice Cream and Apple
+- Pickups are animated to move up and down
 
 **Game mechanics**
+
 The player runs through 2D platform world and eats ice cream. The more ice cream he eats, the bigger and stronger (but slower) he gets. With time, he looses weight. Depending on how big he is, he can do or not do certain things in the world. This aids him in beating the level.
 
 The player needs to reach certain size to beat the level. To make things more interesting, there should be multiple ways of playing (strategy) of beating the same level (e.g. to be able to pass going Fat or Thin).
@@ -28,4 +31,5 @@ You can collect ice cream or vegetables. You can get thin or fat depending on wh
 Depending on your style (going fat or thin), you should be able to pass the level both ways. This increases game replay ability. Ice cream and apples are sometimes spawned randomly so the player chooses what he needs to advance the level.
 
 Future development ideas
+
 There should be a timedown or target apple/icecream to collect to make the game more dynamic and increasingly more challenging (i.e. the Ice Cream could melt with time). The player fat attribute could be carried to next level.
