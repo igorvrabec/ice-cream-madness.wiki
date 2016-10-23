@@ -23,7 +23,7 @@ Basic game mechanics implemented so far:
 
 The player runs through 2D platform world and eats ice cream. The more ice cream he eats, the bigger and stronger (but less mobile) he gets. Depending on how big he is, he can do or not do certain things in the world. This aids him in beating the level.
 
-The player needs to reach certain size to beat the level. To make things more interesting, there should be multiple ways of playing (strategy) of beating the same level (e.g. to be able to pass going Fat or Thin).
+The player needs to reach certain size to beat the level. To make things more interesting, there should be multiple ways of playing (strategy) of beating the same level (e.g. to be able to beat the level taking Fat or Thin approach).
 
 **Character size mechanics**
 
